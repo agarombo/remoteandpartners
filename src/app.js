@@ -236,6 +236,7 @@ function translate() {
   byId("hintTxt").innerHTML = u("hint");
   setText(byId("sndTxt"), u("sound"));
   setText(byId("labClose"), u("labBack"));
+  setText(byId("brandTag"), u("brandTag"));
   setText(byId("connLabel"), u("connect"));
   setText(byId("connSub"), u("channel"));
   setText(byId("connShort"), u("cShort"));

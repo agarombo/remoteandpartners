@@ -224,10 +224,11 @@ const UI = {
     established: "Conexión establecida",
     received: "RECIBIDO",
     call30: "¿PREFERÍS UNA LLAMADA DE 30 MIN? →",
-    introEyebrow: "DOCUMENTACIÓN DE OBRA · AUTOCAD · REVIT",
-    introTitle: "Planos de obra para constructoras y estudios de arquitectura de EE.UU.",
+    brandTag: "ESTUDIO DE DOCUMENTACIÓN",
+    introEyebrow: "ESTUDIO DE DOCUMENTACIÓN DE ARQUITECTURA",
+    introTitle: "Un estudio de documentación para constructoras y estudios de arquitectura de EE.UU.",
     introLead:
-      "Nuestro equipo ha dibujado más de 2.500 juegos de permiso y obra para constructoras de EE.UU.: experiencia acumulada trabajando para otros estudios, antes de Remote &amp; Partners. Trabajamos dentro de tus estándares, tus plantillas y tu biblioteca de modelos.",
+      "Producimos juegos de permiso y obra en AutoCAD y Revit. Nuestro equipo ya dibujó más de 2.500 para constructoras de EE.UU., trabajando para otros estudios antes de Remote &amp; Partners. Trabajamos dentro de tus estándares, tus plantillas y tu biblioteca de modelos.",
     introItems: [
       ["Sets por lote", "Planos de implantación, sets de permiso y options dibujados lote por lote, listos para presentar."],
       ["Biblioteca de modelos", "Modelos nuevos, fachadas y options, y su actualización cuando cambian el código o las especificaciones."],
@@ -430,10 +431,11 @@ const UI = {
     established: "Connection established",
     received: "RECEIVED",
     call30: "RATHER BOOK A 30 MIN CALL? →",
-    introEyebrow: "CONSTRUCTION DOCUMENTS · AUTOCAD · REVIT",
-    introTitle: "Construction documents for US homebuilders and architecture firms.",
+    brandTag: "DOCUMENTATION STUDIO",
+    introEyebrow: "ARCHITECTURAL DOCUMENTATION STUDIO",
+    introTitle: "A documentation studio for US homebuilders and architecture firms.",
     introLead:
-      "Our team has drawn 2,500+ permit and construction sets for US homebuilders: experience built working for other studios, before Remote &amp; Partners. We work inside your standards, your templates and your plan library.",
+      "We produce permit and construction sets in AutoCAD and Revit. Our team has drawn 2,500+ of them for US homebuilders, working for other studios before Remote &amp; Partners. We work inside your standards, your templates and your plan library.",
     introItems: [
       ["Lot-specific sets", "Plot plans, permit sets and options drawn lot by lot, ready to submit."],
       ["Plan library", "New models, elevations and options, kept up to date when codes or specs change."],

@@ -192,6 +192,7 @@ test("the intro card has a visible close button that works like Esc and Explore"
   /* en español el botón también se nombra */
   await s.click("#langBtn");
   assert.match(s.find("#introX").getAttribute("aria-label"), /Cerrar/);
+  assert.match(s.find("#brandTag").textContent, /ESTUDIO DE DOCUMENTACIÓN/);
 });
 
 test("origin chapters build the city and restore it on exit", async (t) => {

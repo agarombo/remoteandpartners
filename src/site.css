@@ -311,6 +311,8 @@ body{
 .brand .word{ display:flex; flex-direction:column; gap:4px; }
 .brand b{ font-weight:500; font-size:23px; line-height:.86; letter-spacing:-.004em; color:var(--ink); }
 .brand i{ font-style:normal; font-weight:500; font-size:9.5px; letter-spacing:.295em; color:var(--coral); }
+/* qué somos, a la vista aunque se cierre la tarjeta de entrada */
+.brand small{ font-family:"IBM Plex Mono",monospace; font-size:9px; letter-spacing:.22em; color:var(--ink-soft); white-space:nowrap; }
 .mono{ font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10px; letter-spacing:.16em; color:var(--ink-soft); }
 
 /* el índice es una tarjeta, no texto suelto sobre la escena: así se lee como
@@ -835,6 +837,7 @@ body.originmode.wiremode #links .link.built{
   .brand .mark{ width:28px; height:28px; }
   .brand b{ font-size:19px; }
   .brand i{ font-size:8px; letter-spacing:.23em; }
+  .brand small{ font-size:7.5px; letter-spacing:.14em; }
 
   /* el nodo sale del centro: en 375px se montaba encima de la marca */
   .connect{ top:13px; left:auto; right:14px; transform:none;

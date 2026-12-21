@@ -213,7 +213,7 @@ const UI = {
     received: "RECIBIDO",
     call30: "¿PREFERÍS UNA LLAMADA DE 30 MIN? →",
     brandTag: "ESTUDIO DE DOCUMENTACIÓN",
-    introEyebrow: "ESTUDIO DE DOCUMENTACIÓN DE ARQUITECTURA",
+    introEyebrow: "ESTUDIO DE DOCUMENTACIÓN",
     introTitle: "Un estudio de documentación para constructoras y estudios de arquitectura de EE.UU.",
     introLead:
       "Producimos juegos de permiso y obra en AutoCAD y Revit. Nuestro equipo ya dibujó más de 2.500 para constructoras de EE.UU., trabajando para otros estudios antes de Remote &amp; Partners. Trabajamos dentro de tus estándares, tus plantillas y tu biblioteca de modelos.",
@@ -420,7 +420,7 @@ const UI = {
     received: "RECEIVED",
     call30: "RATHER BOOK A 30 MIN CALL? →",
     brandTag: "DOCUMENTATION STUDIO",
-    introEyebrow: "ARCHITECTURAL DOCUMENTATION STUDIO",
+    introEyebrow: "DOCUMENTATION STUDIO",
     introTitle: "A documentation studio for US homebuilders and architecture firms.",
     introLead:
       "We produce permit and construction sets in AutoCAD and Revit. Our team has drawn 2,500+ of them for US homebuilders, working for other studios before Remote &amp; Partners. We work inside your standards, your templates and your plan library.",

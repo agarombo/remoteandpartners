@@ -75,24 +75,15 @@ const NB = {
   vd: 1.1,
   cs: 0.16,
   vols: [
-    {
-      x: 0,
-      y: 0,
-      w: 2.3,
-      d: 2.5,
-      lv: 5,
-      pi: 2,
-      vx: 0.5,
-    } /* cuerpo alto, al fondo */,
     /* el cuerpo de Tomás se abre por la cara derecha: es la que mira al
        frente en esta axonometría, y así el escritorio se ve de lleno */
-    { x: 2.3, y: 0.7, w: 1.7, d: 2.3, lv: 3, pi: 1, vx: 0.1, side: "x" },
+    { x: 2.3, y: 0.7, w: 1.7, d: 2.3, lv: 4, pi: 1, vx: 0.1, side: "x" },
     {
       x: 1.1,
       y: 2.5,
       w: 1.9,
       d: 1.6,
-      lv: 2,
+      lv: 3,
       pi: 0,
       vx: 0.25,
     } /* cuerpo bajo, al frente */,

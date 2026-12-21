@@ -1,6 +1,5 @@
 import aguPhoto from "./assets/portraits/agu.jpg";
 import tomPhoto from "./assets/portraits/tom.jpg";
-import roPhoto from "./assets/portraits/ro.jpg";
 
 /* ============================================================
    1. CONTENIDO — editá acá los distritos, textos y colores
@@ -9,7 +8,6 @@ import roPhoto from "./assets/portraits/ro.jpg";
 const PHOTOS = {
   agu: aguPhoto,
   tom: tomPhoto,
-  ro: roPhoto,
 };
 
 /* ---------- datos de contacto ----------
@@ -114,19 +112,9 @@ const DISTRICTS = [
         role: "BIM Specialist",
         bio: "Desarrollo y coordinación BIM, modelado y optimización de workflows digitales aplicados a arquitectura.",
       },
-      {
-        key: "ro",
-        ph: "ro",
-        hue: "purple",
-        area: "TECHNICAL DESIGN &amp; AI",
-        city: "BUENOS AIRES · AR",
-        name: "Rocío González",
-        role: "AutoCAD Specialist · AI Team",
-        bio: "Documentación y desarrollo técnico en AutoCAD. Integra además el área de AI, explorando e implementando inteligencia artificial dentro de los procesos del estudio.",
-      },
     ],
     specs: [
-      ["3", "NODOS"],
+      ["2", "NODOS"],
       ["0", "OFICINAS"],
       ["100%", "REMOTO"],
     ],
@@ -619,14 +607,9 @@ const EN = {
         role: "BIM Specialist",
         bio: "BIM development and coordination, modelling and optimisation of digital workflows applied to architecture.",
       },
-      {
-        area: "TECHNICAL DESIGN &amp; AI",
-        role: "AutoCAD Specialist · AI Team",
-        bio: "Technical documentation and development in AutoCAD. Also part of the AI area, exploring and implementing artificial intelligence across the studio's processes.",
-      },
     ],
     specs: [
-      ["3", "NODES"],
+      ["2", "NODES"],
       ["0", "OFFICES"],
       ["100%", "REMOTE"],
     ],

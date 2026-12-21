@@ -103,18 +103,20 @@ test("network portraits and keyboard navigation work in both languages", async (
   await s.click("#nav .c-orange");
   await s.advance(3000);
   assert.ok(!s.find("#panel").classList.contains("person"));
-  assert.equal(s.document.querySelectorAll("#panel .net [data-p]").length, 3);
+  assert.equal(s.document.querySelectorAll("#panel .net [data-p]").length, 2);
   await s.click('#panel [data-p="0"]');
   assert.match(s.find("#panel").textContent, /Agustín/);
   assert.match(s.find(".portrait").src, /assets\/agu-/);
   await s.key("ArrowRight");
   assert.match(s.find("#panel").textContent, /Tomás/);
+  /* con dos personas, la flecha da la vuelta: vuelve a Agustín */
   await s.key("ArrowRight");
-  assert.match(s.find(".portrait").src, /assets\/ro-/);
+  assert.match(s.find(".portrait").src, /assets\/agu-/);
   await s.click("#langBtn");
   assert.equal(s.document.documentElement.lang, "es");
   await s.key("ArrowRight");
-  assert.match(s.find(".portrait").src, /assets\/agu-/);
+  assert.match(s.find(".portrait").src, /assets\/tom-/);
+  assert.ok(!s.find("#panel").textContent.includes("Rocío"));
 });
 
 test("territory and typology build on demand and remain interactive on revisit", async (t) => {

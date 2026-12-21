@@ -19,13 +19,13 @@ export function originHTML(step, count) {
   /* la red no enumera capacidades: eso es trabajo de SERVICES */
   if (s === 3) {
     h +=
-      '<div class="specs"><div><span class="n">03</span><span class="l">' +
+      '<div class="specs"><div><span class="n">02</span><span class="l">' +
       u("oPeople") +
       "</span></div>" +
       '<div><span class="n">05</span><span class="l">' +
       u("oDisc") +
       "</span></div>" +
-      '<div><span class="n">03</span><span class="l">' +
+      '<div><span class="n">02</span><span class="l">' +
       u("oPlaces") +
       "</span></div></div>";
   }
